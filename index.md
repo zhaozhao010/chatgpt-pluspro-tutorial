@@ -1,36 +1,49 @@
 ---
 layout: default
-title: "ChatGPT Account ID 免密核销与订阅故障速查表"
-description: "按下单前、付款后和续费三个阶段查找答案，查看 Plus 实测截图、第三方订单入口及 Codex 用量说明。"
+title: "ChatGPT Account ID 站内直充与订阅故障速查表"
+description: "按订单状态排查付款未跳转、Account ID 格式错误、iOS 订阅冲突、Pro 续费后 Codex 周额度未重置和发票问题。"
 permalink: /
 ---
 
 # ChatGPT Plus / Pro 订阅进度核验与异常速查中心
 
-准备开通 Plus 或 Pro，先看实际所在地是否在[服务支持范围](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)内。已经付过款，先找收据上的收款方。同样是订阅未生效，银行拒付、商店扣款和卡密待核销需要查的地方各不相同。
+小羊Plus 为独立第三方服务平台，非 OpenAI 官方。
 
-**快捷入口**　[GitHub 主仓库 · ChatGPT充值与代充完整图文教程](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial) ｜ [小羊Plus官网 · 查看 ChatGPT代充商品与订单](https://xiaoyangplus.com/)
+**2026 年 12 月 25 日实测** · [观看 5 分 47 秒站内直充视频](https://xiaoyangplus.com/guide.html)
+
+[GitHub 主仓库 · ChatGPT充值与代充完整图文教程](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial) ｜ [小羊Plus官网 · 订单查询与站内直充](https://xiaoyangplus.com)
+
+<a id="tutorial"></a>
 
 ## 按当前进度速查
 
-| 你看到的情况 | 先做什么 |
+微信或支付宝付款后，回到原浏览器填写 36 位 Account ID。订单页看排队进度，ChatGPT 账号里看最终套餐。
+
+| 你卡在哪一步 | 现在做什么 |
 | --- | --- |
-| 还在比较价格 | 把同一套餐、同一订阅周期的结算总额放在一起比，再看是否自动续费。 |
-| 银行提示拒付 | 查银行通知，确认有没有待处理交易。没有扣款时，再向发卡行核实线上订阅权限。[查看银行卡被拒排查 Issue](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial/issues/4) |
-| 已拿到卡密 | 回到原订单的核销入口，核对目标账号。卡密和订单截图都不要发到公开评论区。[微信/支付宝 Account ID 免密核销 Issue](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial/issues/3) |
-| 有收据，账号仍显示免费 | 确认当前登录的是购买时的账号，再凭收据联系实际收款方，先别重复下单。 |
-| 套餐生效，Codex 提示限额 | 单独查[Codex 用量与重置时间]({{ '/codex/codex-usage-limits.html' | relative_url }})，区分订阅是否有效和当前用量是否耗尽。 |
+| 不确定买哪一档 | 对照[渠道对比表](chatgpt-chongzhi-daichong-2026.md)，核对 Plus、Pro 100 或 Pro 200 的期限和含票价 |
+| 银行提示拒付 | 先查是否已扣款。没有流水，再查跨境扣款权限。[银行卡被拒排查 Issue](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial/issues/4) |
+| 付款后没有自动跳转 | 从「订单查询」找原订单，进入直充页。[直充简版](chatgpt-plus-pro-weChat-alipay.md) · [付款问答](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial/issues/3) |
+| Account ID 格式错误 | 看是否带有引号、空格、字段名。按 [ID 查询步骤](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial#account-id-lookup)重新复制 |
+| 正在排队 | 记下订单号。关掉浏览器后仍可从原订单查看实时进度 |
+| 已完成，仍显示 Free | 刷新 chatgpt.com，核对邮箱、登录方式和工作区，再对照[套餐生效截图](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial#xiaoyangplus-recharge) |
 
-## 核心问答
+## 12 月续费与开票排查
 
-### 微信或支付宝付款后，怎样判断已经到账？
+### 订阅还没到期，能直接升级吗？
 
-付款回执说明钱付出去了。验收还要看自己的 ChatGPT 账号是否显示所购套餐，以及账单页列出的续费或到期信息。主仓库记录的是一笔 Plus 订单，附有[付款、核销和套餐生效截图](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial)。购买 Pro 时，请按 Pro 商品页单独核对价格和交付条件。
+查上次收据。网页银行卡订阅仍有效时，等原周期到期再用小羊Plus的 iOS 渠道。原订阅走 Apple App Store，可直接升级覆盖，先确认新周期从哪天开始。
 
-### 下单页面要求填写 Account ID，可以给哪些信息？
+### Pro 续费成功，为什么 Codex 周额度没到 100%？
 
-先确认域名和订单，再按主仓库的方法，在自己已登录的浏览器中查询。表单只填 Account ID 本身。如果对方还要求密码、验证码、Cookie 或完整登录数据，就停止操作。遇到查询失败时，也不要把控制台截图发给客服。
+打开 Settings → Usage，对照订阅到期日和每周用量重置时间。原用量周期还没结束时，续费后仍会显示本周已用部分。[查询 Codex 剩余额度]({{ '/codex/codex-usage-limits.html' | relative_url }})
 
-### 退款或取消续费，应该找谁？
+### 公司报销，付款前要填哪些信息？
 
-从收据辨认账单来源。官网订阅去账号的订阅管理入口，应用商店订单回到购买时使用的商店。通过小羊Plus下单，请保存订单号，并对照[平台退款规则](https://xiaoyangplus.com/refund.html)核对适用条件。取消下期续费与申请退回本期款项是两件事，应分别确认处理结果。
+勾选含票价，核对公司全称、税号和收票邮箱。个人垫付也要先问清财务要求的抬头。[查看开票步骤](https://xiaoyangplus.com/guides/chatgpt-gemini-invoice-reimbursement-2026.html)
+
+<a id="risk-guide"></a>
+
+### 直充需要登录验证码吗？
+
+直充页只填 Account ID。密码、验证码和 Session 都留在自己设备上。若桌面端要求身份验证，先在网页端核对已开通的账号，再用原登录方式完成验证。

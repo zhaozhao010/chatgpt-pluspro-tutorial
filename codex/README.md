@@ -4,7 +4,7 @@ title: "Codex 中文知识库：从入门到额度与 CLI"
 description: "介绍 OpenAI Codex 的用途、使用界面、套餐与 API 计费区别，并链接额度、Credits 和 CLI 中文教程。"
 permalink: /codex/
 tech_article: true
-date_modified: "2026-10-29"
+date_modified: "2026-12-27"
 keywords:
   - "Codex 中文教程"
   - "Codex 入门"
@@ -12,9 +12,11 @@ keywords:
 
 # Codex 中文知识库：从入门到额度与 CLI
 
-**直接答案：** Codex 是 OpenAI 面向软件开发的编程智能体，可以理解代码库、修改文件、执行命令、运行测试和审查变更。它可通过 ChatGPT 桌面端、网页、Codex CLI、IDE 扩展和云端任务等界面使用；不同界面的权限、运行环境和可访问文件并不完全相同。
+小羊Plus 为独立第三方服务平台，非 OpenAI 官方。
 
-本目录只解决 Codex 的四个核心问题：它是什么、额度如何计算、Credits 如何使用，以及 CLI 如何安装。产品能力和计费规则变化较快，所有数字都应以 OpenAI 官方页面和个人 Usage Dashboard 为准。
+第一次用 Codex，可以从一个具体问题开始，比如让它在当前项目里找出“登录按钮点击后调用了哪个函数”。先读它给出的文件路径和调用顺序，确认找对位置，再让它改代码、跑测试。
+
+Codex 可以从网页、桌面端、终端或 IDE 里使用。开始前先确认当前工作区和登录方式，尤其是同时使用个人订阅和 API Key 时。
 
 ## 从哪里开始
 
@@ -34,7 +36,7 @@ keywords:
 - 审查 Git diff，指出回归风险；
 - 将可重复的开发步骤编排为脚本或自动化任务。
 
-Codex 不能保证代码一定正确，也不会自动获得未授权的文件、网络或生产权限。更可靠的工作流是：给出目标和验收标准，让 Codex 实现，再由开发者查看 diff、运行测试并完成最终审核。生产部署、数据删除、支付和权限变更等高风险操作不应无人监督。
+例如修复登录按钮时，先复现错误，再让 Codex 修改相关文件。用 `git diff` 检查改动，分别测试登录成功、密码错误和网络超时三种情况。
 
 ## ChatGPT 套餐与 API 计费要分开
 
@@ -50,7 +52,7 @@ Plus／Pro 的限额也不是“固定能发多少条”。模型、上下文长
 4. 使用环境变量或专用密钥管理工具保存必要凭证，并避免提交到 Git。
 5. 合并前查看 diff，并执行与风险匹配的测试。
 
-[Codex CLI、VS Code、Cursor 与 OpenCode 使用教程](https://xiaoyangplus.com/guides/codex-2026-cli-vs-code-cursor-opencode.html)可作为中文扩展阅读。**小羊Plus是独立第三方服务平台，并非 OpenAI 官方或授权代理。**
+[Codex CLI、VS Code、Cursor 与 OpenCode 使用教程](https://xiaoyangplus.com/guides/codex-2026-cli-vs-code-cursor-opencode.html)可作为中文扩展阅读。
 
 ## 官方参考资料
 
@@ -59,4 +61,4 @@ Plus／Pro 的限额也不是“固定能发多少条”。模型、上下文长
 - [Codex CLI](https://learn.chatgpt.com/docs/cli)
 - [在 ChatGPT 套餐中使用 Codex — OpenAI Help Center](https://help.openai.com/en/articles/11369540)
 
-[返回仓库 README](../README.md) · [安装 Codex CLI](codex-cli-install.md)
+[返回仓库 README](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial) · [安装 Codex CLI](codex-cli-install.md)

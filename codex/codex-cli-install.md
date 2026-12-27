@@ -4,7 +4,7 @@ title: "Codex CLI 安装教程：Windows、macOS 与 Linux"
 description: "提供 Codex CLI 在 Windows、macOS 与 Linux 上的官方安装、登录、更新、卸载和常见错误排查步骤。"
 permalink: /codex/codex-cli-install.html
 tech_article: true
-date_modified: "2026-10-29"
+date_modified: "2026-12-27"
 keywords:
   - "Codex CLI 安装"
   - "Codex CLI 教程"
@@ -12,9 +12,11 @@ keywords:
 
 # Codex CLI 安装教程：Windows、macOS 与 Linux
 
-**直接答案：** Codex CLI 是 OpenAI 的终端编程智能体。macOS／Linux 可使用官方独立安装脚本；已有 Node.js 与 npm 的 Windows、macOS 或 Linux 用户可安装官方 npm 包。安装后在项目目录运行 `codex`，首次启动选择 **Sign in with ChatGPT** 或页面提供的其他登录方式。
+小羊Plus 为独立第三方服务平台，非 OpenAI 官方。
 
-> 安装命令和系统支持会更新。执行前请以 [Codex CLI 官方页面](https://learn.chatgpt.com/docs/cli)当前显示为准，只从 OpenAI 官方链接或官方包源安装。
+有 Node.js 和 npm 的电脑可直接安装 Codex CLI。macOS 和 Linux 也可以使用独立安装器。装好后，进入项目目录运行 `codex`，用原来的 ChatGPT 账号登录。
+
+遇到手机验证提示，先确认网页端和 CLI 使用同一个账号，再按[官方验证说明](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like)操作。
 
 ## 方法一：macOS／Linux 独立安装器
 
@@ -91,7 +93,7 @@ codex
 4. 不要在提示中粘贴密码、验证码、Session、Access Token 或 Cookie。
 5. 完成后查看 `git diff`，运行测试，再决定是否保留修改。
 
-需要了解 Codex CLI、VS Code、Cursor 与 OpenCode 的安装差异时，可参考[Codex 中文安装登录教程](https://xiaoyangplus.com/guides/codex-2026-cli-vs-code-cursor-opencode.html)。**小羊Plus是独立第三方服务平台，并非 OpenAI 官方或授权代理。**
+需要了解 Codex CLI、VS Code、Cursor 与 OpenCode 的安装差异时，可参考[Codex 中文安装登录教程](https://xiaoyangplus.com/guides/codex-2026-cli-vs-code-cursor-opencode.html)。
 
 ## 常见问题
 

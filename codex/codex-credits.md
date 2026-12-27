@@ -4,7 +4,7 @@ title: "Codex Credits 指南：额度用完后的购买、消耗与预算控制"
 description: "区分 Codex Credits、ChatGPT 套餐额度和 API 余额，说明购买入口、动态消耗、自动充值与预算控制。"
 permalink: /codex/codex-credits.html
 tech_article: true
-date_modified: "2026-10-29"
+date_modified: "2026-12-27"
 keywords:
   - "Codex Credits"
   - "Codex 额度用完"
@@ -12,7 +12,9 @@ keywords:
 
 # Codex Credits 指南：额度用完后的购买、消耗与预算控制
 
-**直接答案：** Codex Credits 是套餐包含用量之外的弹性付费机制。对符合条件的 ChatGPT Plus／Pro 账号，系统会先使用套餐包含的 Codex 用量；达到相应限额后，支持的功能才从已购买 Credits 中继续扣除。是否能购买、单次消耗和可用功能以个人 Usage Dashboard 为准。
+小羊Plus 为独立第三方服务平台，非 OpenAI 官方。
+
+用 ChatGPT 登录 Codex 时，先消耗套餐包含的用量。触及限额后，支持额外点数的任务可以继续使用 Credits。买点数前先看 Usage 中的周重置时间，尤其是刚续过 Pro 的账号。
 
 ## Credits、套餐额度和 API 余额不是一回事
 
@@ -32,7 +34,7 @@ keywords:
 4. 购买后在同一 Usage Dashboard 查看余额与近期消耗。
 5. CLI 中可用 `/status` 查看当前会话的相关使用状态。
 
-Credits 功能可能按账号、地区和方案逐步提供。如果页面没有购买入口，不应通过陌生链接或代购凭证绕过官方界面。
+如果找不到购买入口，先检查当前账号和工作区，再从 Usage 查看剩余用量和刷新日期。
 
 ## 为什么同一条消息扣除不同
 
@@ -59,7 +61,7 @@ Credits 是对底层使用成本的简化表示，不等于“一条消息一个
 - **每周频繁触顶：** 比较更高套餐与实际 Credit 支出的总成本；
 - **程序化、本地 API 工作流：** 单独评估 API 账单，不要把它与订阅 Credits 混算。
 
-[Codex 点数充值与额度用完后的处理方法](https://xiaoyangplus.com/guides/codex-2026.html)可作为中文延伸阅读。**小羊Plus是独立第三方服务平台，并非 OpenAI 官方或授权代理。**
+[Codex 点数充值与额度用完后的处理方法](https://xiaoyangplus.com/guides/codex-2026.html)可作为中文延伸阅读。
 
 ## 安全提醒
 

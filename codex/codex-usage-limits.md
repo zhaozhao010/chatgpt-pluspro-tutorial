@@ -4,7 +4,7 @@ title: "Codex 额度怎么计算：Plus、Pro 限额与查询方法"
 description: "说明模型、上下文、任务复杂度和执行方式如何影响 Codex 额度，并介绍 Usage Dashboard、/status 与额度用完后的处理方法。"
 permalink: /codex/codex-usage-limits.html
 tech_article: true
-date_modified: "2026-10-29"
+date_modified: "2026-12-27"
 keywords:
   - "Codex 额度"
   - "Codex 使用限制"
@@ -12,7 +12,9 @@ keywords:
 
 # Codex 额度怎么计算：Plus、Pro 限额与查询方法
 
-**直接答案：** Codex 额度不是固定的“每天多少条消息”。OpenAI 会根据 ChatGPT 方案、所用模型、任务规模、上下文、推理强度、工具调用以及本地或云端执行方式计算消耗；本地任务和云端任务还可能共享使用窗口，并可能存在额外的每周限制。最准确的信息来自个人 Usage Dashboard，CLI 用户可输入 `/status` 查看当前状态。
+小羊Plus 为独立第三方服务平台，非 OpenAI 官方。
+
+打开 **Settings → Usage**，先看剩余用量和重置时间。Plus 用户要区分五小时窗口与每周上限，Pro 用户重点看每周上限。某个模型单独提示限额时，查看该提示里的时间。
 
 ## 为什么不能用固定条数比较
 
@@ -39,7 +41,7 @@ keywords:
 
 ### Usage Dashboard
 
-打开 Codex 的 **Settings → Usage**。根据账号当前界面，可查看使用窗口、重置时间、Credits 余额和近期消耗。网上的套餐对比只能用于理解量级，做项目计划时应以自己的 Dashboard 为准。
+把 Weekly limit 的剩余百分比和下次重置时间一起记下。**Pro 100 / Pro 200 续费和 Codex 周额度重置不同步**。例如周一续费、周四才到原窗口的刷新时间，周一仍可能看到上周剩下的额度。要安排大规模重构，优先看周刷新日。
 
 ### Codex CLI
 
@@ -60,9 +62,7 @@ keywords:
 5. 符合条件的 Plus／Pro 用户可按页面提示购买 [Codex Credits](codex-credits.md)。
 6. 长期频繁触顶时，再依据实际账单评估更高方案或 API 路径。
 
-OpenAI Support 通常不会为正常用尽的限额手动重置。不要相信“固定条数永久不变”或“所有账号额度完全一致”的承诺。
-
-[Codex 点数与额度用完后的处理方法](https://xiaoyangplus.com/guides/codex-2026.html)提供了中文背景说明。**小羊Plus是独立第三方服务平台，并非 OpenAI 官方或授权代理。**
+[Codex 点数与额度用完后的处理方法](https://xiaoyangplus.com/guides/codex-2026.html)提供了中文背景说明。
 
 ## 如何减少无效消耗
 

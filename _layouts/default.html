@@ -180,7 +180,7 @@
     <main id="main-content" class="site-main{% if page.home %} home-main{% endif %}{% if page.readme_home %} readme-home{% endif %}">
       <article class="article-content">
         {%- if page.tech_article -%}
-        <p class="article-meta">小羊Plus知识库整理 · 更新于 {{ page.date_modified }} · 独立第三方资料</p>
+        <p class="article-meta">小羊Plus知识库整理 · 更新于 {{ page.date_modified }}</p>
         {%- endif -%}
         {{ content }}
       </article>
@@ -194,11 +194,12 @@
         </div>
         <div class="footer-links">
           <a href="{{ '/' | relative_url }}">知识库首页</a>
-          <a href="https://xiaoyangplus.com/" rel="noopener nofollow">小羊Plus</a>
           <a href="https://help.openai.com/" rel="noopener">OpenAI Help Center</a>
         </div>
       </div>
-      <div class="footer-disclaimer">小羊Plus是独立第三方服务平台，并非 OpenAI 官方网站或授权代理。</div>
+      {% unless content contains "小羊Plus 为独立第三方服务平台" %}
+      <div class="footer-disclaimer">小羊Plus 为独立第三方服务平台，非 OpenAI 官方。</div>
+      {% endunless %}
     </footer>
   </body>
 </html>
