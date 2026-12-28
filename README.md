@@ -70,7 +70,7 @@ fetch('/api/auth/session').then(r=>r.json()).then(s=>console.log('Account ID:', 
 
 ![对照 Account ID 的分组和短横线检查格式](https://xiaoyangplus.com/assets/guide/06-redeem-verify.png?v=20261225)
 
-经常查询可用 [tools/ 实用脚本目录](./tools/README.md)里的 Tampermonkey 油猴脚本。菜单里点一次就能查看 ID，目录里另有 Python 网络连通性自检工具。
+使用 Edge 或 Chrome，可以直接查看 [Account ID 快捷助手源码与安装说明](./extension/README.md)。[tools/ 实用脚本目录](./tools/README.md)另有 Tampermonkey 油猴脚本和 Python 网络连通性自检工具。
 
 #### 5. 提交 Account ID，查看排队进度
 

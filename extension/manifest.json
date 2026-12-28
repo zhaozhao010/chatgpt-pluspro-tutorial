@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "小羊Plus Account ID 快捷助手（适用于 ChatGPT）",
+  "short_name": "Account ID 助手",
+  "version": "1.0.0",
+  "description": "纯本地一键读取已登录 ChatGPT 页面的 36 位 Account ID，不读取密码与 Token、不上传任何数据，附账单与 Codex 额度快捷入口。",
+  "homepage_url": "https://xiaoyangplus.com",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "一键读取 36 位 Account ID",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}

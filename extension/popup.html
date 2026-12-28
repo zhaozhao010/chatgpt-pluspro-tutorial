@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account ID 快捷助手</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="head">
+      <div class="brand">
+        <img class="brand-icon" src="icons/icon-48.png" alt="小羊Plus" width="28" height="28" />
+        <div>
+          <h1 class="brand-title">Account ID 快捷助手</h1>
+          <p class="brand-sub">纯本地读取 · 零数据上传</p>
+        </div>
+      </div>
+      <button id="refreshBtn" class="icon-btn" type="button" title="重新检测">刷新</button>
+    </header>
+
+    <main id="content" class="main">
+      <div class="state-card is-loading">
+        <div class="state-text">正在检测当前标签页…</div>
+      </div>
+    </main>
+
+    <section class="tools" aria-label="快捷排查入口">
+      <div class="section-label">常用快捷入口</div>
+      <div class="tool-grid">
+        <a class="tool-link" href="https://chatgpt.com/#settings/Billing" target="_blank" rel="noopener noreferrer">
+          <strong>查订阅来源</strong>
+          <span>区分银行卡 / App Store</span>
+        </a>
+        <a class="tool-link" href="https://chatgpt.com/codex/settings/usage" target="_blank" rel="noopener noreferrer">
+          <strong>查 Codex 额度</strong>
+          <span>看 Weekly limit 重置日</span>
+        </a>
+        <a class="tool-link" href="https://xiaoyangplus.com/guide.html" target="_blank" rel="noopener noreferrer">
+          <strong>视频与图文教程</strong>
+          <span>5 分钟实测演示</span>
+        </a>
+        <a class="tool-link" href="https://xiaoyangplus.com" target="_blank" rel="noopener noreferrer">
+          <strong>小羊Plus 官网</strong>
+          <span>站内直充与订单查询</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>不读取密码 / Session Token · 100% 开源</span>
+      <a href="https://github.com/zhaozhao010/chatgpt-pluspro-tutorial" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

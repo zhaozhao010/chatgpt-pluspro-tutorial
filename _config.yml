@@ -32,6 +32,7 @@ defaults:
       image: "/chatgpt-pluspro-tutorial/image/chatgpt-plus-cover.png"
 
 exclude:
+  - extension
   - LICENSE
   - Gemfile
   - Gemfile.lock
