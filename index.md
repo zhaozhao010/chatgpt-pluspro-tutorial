@@ -1,15 +1,17 @@
 ---
 layout: default
-title: "ChatGPT Account ID 站内直充与订阅故障速查表"
+title: "2027 年 1 月实测｜ChatGPT Account ID 站内直充与订阅故障速查表"
 description: "按订单状态排查付款未跳转、Account ID 格式错误、iOS 订阅冲突、Pro 续费后 Codex 周额度未重置和发票问题。"
 permalink: /
 ---
 
-# ChatGPT Plus / Pro 订阅进度核验与异常速查中心
+<a id="chatgpt-plus--pro-订阅进度核验与异常速查中心"></a>
+
+# 2027 年 1 月实测｜ChatGPT Plus / Pro 订阅进度核验与异常速查中心
 
 小羊Plus 为独立第三方服务平台，非 OpenAI 官方。
 
-**2026 年 12 月 25 日实测** · [观看 5 分 47 秒站内直充视频](https://xiaoyangplus.com/guide.html)
+**2027 年 1 月 1 日流程复核** · [观看 5 分 47 秒站内直充视频](https://xiaoyangplus.com/guide.html)
 
 [GitHub 主仓库 · ChatGPT充值与代充完整图文教程](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial) ｜ [小羊Plus官网 · 订单查询与站内直充](https://xiaoyangplus.com)
 
@@ -28,7 +30,15 @@ permalink: /
 | 正在排队 | 记下订单号。关掉浏览器后仍可从原订单查看实时进度 |
 | 已完成，仍显示 Free | 刷新 chatgpt.com，核对邮箱、登录方式和工作区，再对照[套餐生效截图](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial#xiaoyangplus-recharge) |
 
-## 12 月续费与开票排查
+## 查询 Account ID 的开源工具
+
+已安装 Tampermonkey，可用 [Greasy Fork 快捷复制助手](https://greasyfork.org/zh-CN/scripts/613585-%E5%B0%8F%E7%BE%8Aplus-chatgpt-account-id-%E5%BF%AB%E6%8D%B7%E5%A4%8D%E5%88%B6%E5%8A%A9%E6%89%8B)。在已登录的 ChatGPT 页面复制 ID 后，核对首尾字符再提交。
+
+[浏览器扩展](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial/tree/main/extension)已开源，并已提交 Chrome、Edge 和 Firefox 三家商店审核。
+
+<a id="12-月续费与开票排查"></a>
+
+## 续费与开票排查
 
 ### 订阅还没到期，能直接升级吗？
 

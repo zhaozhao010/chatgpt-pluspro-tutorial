@@ -2,6 +2,12 @@
 
 ## Account ID 油猴脚本
 
+**快捷复制版**：[在 Greasy Fork 安装小羊Plus ChatGPT Account ID 快捷复制助手](https://greasyfork.org/zh-CN/scripts/613585-%E5%B0%8F%E7%BE%8Aplus-chatgpt-account-id-%E5%BF%AB%E6%8D%B7%E5%A4%8D%E5%88%B6%E5%8A%A9%E6%89%8B)。MIT 开源，在浏览器内从 ChatGPT 的同源响应中提取 Account ID，点击复制即可写入剪贴板。
+
+也可以查看[浏览器扩展源码](https://github.com/zhaozhao010/chatgpt-pluspro-tutorial/tree/main/extension)。扩展已提交 Chrome Web Store、Microsoft Edge Add-ons 和 Firefox Add-ons 审核。
+
+### 仓库菜单查询版
+
 [`get-account-id.user.js`](get-account-id.user.js) 在用户已登录的 ChatGPT 页面提供手动查询菜单。
 
 1. 在 Chrome 或 Edge 安装并启用 Tampermonkey，按扩展提示开启运行用户脚本所需的浏览器权限。

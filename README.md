@@ -1,10 +1,12 @@
-# 2026 国内 ChatGPT充值与ChatGPT代充指南：微信／支付宝开通 Plus、Pro
+<a id="2026-国内-chatgpt充值与chatgpt代充指南微信支付宝开通-pluspro"></a>
+
+# 2027 年 1 月实测｜国内 ChatGPT充值与ChatGPT代充指南：微信／支付宝开通 Plus、Pro
 
 [小羊Plus](https://xiaoyangplus.com) 为独立第三方服务平台，非 OpenAI 官方。
 
-**2026 年 12 月 25 日实测** · [5 分 47 秒完整视频与图文教程](https://xiaoyangplus.com/guide.html) · [订阅故障速查表](https://zhaozhao010.github.io/chatgpt-pluspro-tutorial/)
+**2027 年 1 月 1 日流程复核** · [5 分 47 秒完整视频与图文教程](https://xiaoyangplus.com/guide.html) · [订阅故障速查表](https://zhaozhao010.github.io/chatgpt-pluspro-tutorial/)
 
-用微信或支付宝付款后，浏览器会自动进入小羊Plus站内直充页。填入自己的 **36 位 Account ID**，就能看到排队进度。全程无需向平台提供密码、验证码、Session、Access Token 或 Cookie。下面用一笔 ChatGPT Plus 订单演示，最后一张图是回到 ChatGPT 刷新后的套餐状态。
+ChatGPT Plus、Pro 100 和 Pro 200 都可以用微信或支付宝付款。付款后，浏览器自动进入小羊Plus站内直充页。填入自己的 **36 位 Account ID**，就能查看排队进度，全程无需向平台提供密码、验证码、Session、Access Token 或 Cookie。下方七张图记录了 2026 年 12 月 25 日一笔 Plus 订单从选套餐到确认到账的过程。
 
 ## 目录
 
@@ -13,7 +15,7 @@
   - [小羊Plus站内直充](#xiaoyangplus-recharge)
   - [如何查询 Account ID](#account-id-lookup)
   - [ChatGPT 官网直接订阅](#official-subscription)
-- [12 月常见问题排查](#before-subscribe)
+- [常见问题排查](#before-subscribe)
 - [Plus、Pro 与 Codex 对比](#comparison)
 - [Codex 教程](#codex-guides)
 - [Account ID 与订单安全](#risk-guide)
@@ -60,6 +62,8 @@
 
 #### 4. 如何安全查询自己的 ChatGPT Account ID
 
+装有 Tampermonkey 的用户可以直接安装 [Greasy Fork 上的「小羊Plus ChatGPT Account ID 快捷复制助手」](https://greasyfork.org/zh-CN/scripts/613585-%E5%B0%8F%E7%BE%8Aplus-chatgpt-account-id-%E5%BF%AB%E6%8D%B7%E5%A4%8D%E5%88%B6%E5%8A%A9%E6%89%8B)。脚本采用 MIT 许可，在已登录的 ChatGPT 页面请求同源接口，在浏览器内提取 36 位 ID。
+
 在电脑的 Chrome 或 Edge 中登录 [ChatGPT](https://chatgpt.com/)，确认头像菜单里的邮箱和工作区。按 `F12`，打开 Console（控制台）。读懂下面的代码后，在当前 ChatGPT 标签页执行，它只打印 `account.id`。
 
 ```javascript
@@ -70,7 +74,10 @@ fetch('/api/auth/session').then(r=>r.json()).then(s=>console.log('Account ID:', 
 
 ![对照 Account ID 的分组和短横线检查格式](https://xiaoyangplus.com/assets/guide/06-redeem-verify.png?v=20261225)
 
-使用 Edge 或 Chrome，可以直接查看 [Account ID 快捷助手源码与安装说明](./extension/README.md)。[tools/ 实用脚本目录](./tools/README.md)另有 Tampermonkey 油猴脚本和 Python 网络连通性自检工具。
+**开源工具与延伸阅读**
+
+- [Account ID 浏览器扩展源码与安装说明](./extension/README.md) · 已提交 Chrome Web Store、Microsoft Edge Add-ons 和 Firefox Add-ons 审核。
+- [油猴脚本与网络自检工具](./tools/README.md) · 对照 Greasy Fork 快捷复制版和仓库菜单查询版，按需安装一种。
 
 #### 5. 提交 Account ID，查看排队进度
 
@@ -100,8 +107,9 @@ fetch('/api/auth/session').then(r=>r.json()).then(s=>console.log('Account ID:', 
 **官方直订和 ChatGPT代充有什么区别？** 最容易混淆的是查单入口。官网直订从账号账单查收据，App Store 内购从 Apple 订阅查，站内直充先查小羊Plus订单。微信或支付宝流水能证明付款，最终到账要看目标账号里的套餐。
 
 <a id="before-subscribe"></a>
+<a id="12-月常见问题排查"></a>
 
-## 12 月常见问题排查
+## 常见问题排查
 
 ### 银行卡订阅还没到期，能用 iOS 渠道升级吗？
 
@@ -196,4 +204,5 @@ fetch('/api/auth/session').then(r=>r.json()).then(s=>console.log('Account ID:', 
 
 ## 更新日志
 
+- 2027-01-01：复核 Plus、Pro 100、Pro 200 站内免密直充流程，新增 Greasy Fork 开源脚本入口。浏览器扩展已提交 Chrome、Edge 和 Firefox 三家商店审核。
 - 2026-12-27：升级为 Account ID 站内直充流程，更新 5 分 47 秒视频和七张实测截图，新增订阅渠道冲突、Codex 周额度、桌面登录及开票排查。
